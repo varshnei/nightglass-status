@@ -1,0 +1,39 @@
+{
+ "schema": 1,
+ "rig": "Swan Reach",
+ "updated": "2026-12-20T03:57:02+10:30",
+ "stale_after_min": 30,
+ "state": "idle",
+ "roof": "open",
+ "sky": "safe",
+ "target": null,
+ "filter": null,
+ "guiding": null,
+ "tonight": {
+  "date": "2026-12-19",
+  "subs": 91,
+  "hours": 5.18,
+  "by_filter": {
+   "B": {
+    "subs": 5,
+    "hours": 0.17
+   },
+   "G": {
+    "subs": 7,
+    "hours": 0.23
+   },
+   "Ha": {
+    "subs": 43,
+    "hours": 3.58
+   },
+   "L": {
+    "subs": 25,
+    "hours": 0.83
+   },
+   "R": {
+    "subs": 11,
+    "hours": 0.37
+   }
+  }
+ }
+}
