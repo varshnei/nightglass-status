@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "rig": "Swan Reach",
+ "updated": "2027-01-02T23:03:01+10:30",
+ "stale_after_min": 30,
+ "state": "imaging",
+ "roof": "open",
+ "sky": "safe",
+ "target": "Barnard's Loop (Sh2-276) P30",
+ "filter": "B",
+ "guiding": {
+  "state": "guiding",
+  "rms_arcsec": 0.93
+ },
+ "tonight": {
+  "date": "2027-01-02",
+  "subs": 25,
+  "hours": 1.13,
+  "by_filter": {
+   "B": {
+    "subs": 4,
+    "hours": 0.13
+   },
+   "G": {
+    "subs": 8,
+    "hours": 0.27
+   },
+   "Ha": {
+    "subs": 6,
+    "hours": 0.5
+   },
+   "R": {
+    "subs": 7,
+    "hours": 0.23
+   }
+  }
+ }
+}
